@@ -13,7 +13,7 @@ A modern inventory workspace for small businesses. StockFlow is being developed 
 Requirements: Node.js 20.19+ or 22.12+.
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
